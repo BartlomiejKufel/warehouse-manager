@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="warehouse-manager.client/warehouse-manager.client.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+  <Project Path="warehouse-manager.Server/warehouse-manager.Server.csproj" />
+</Solution>

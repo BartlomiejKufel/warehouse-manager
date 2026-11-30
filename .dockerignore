@@ -1,0 +1,13 @@
+**/.git
+.env
+**/.env
+**/.env.*
+**/.vs
+**/.vscode
+**/bin
+**/obj
+**/node_modules
+**/dist
+**/*.user
+**/*.suo
+**/npm-debug.log
